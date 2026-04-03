@@ -1,0 +1,500 @@
+{
+  "breathingExercises": [
+    {
+      "id": "breathing_01",
+      "name": "Box Breathing",
+      "category": "breathing",
+      "difficulty": "beginner",
+      "durationSeconds": 120,
+      "summary": "Box breathing is a simple technique used by Navy SEALs to calm the mind. You breathe in a square pattern: inhale, hold, exhale, hold, each for four counts.",
+      "steps": [
+        "Let's begin box breathing. Find a comfortable position and close your eyes if you'd like.",
+        "Breathe in slowly through your nose for four counts. One, two, three, four.",
+        "Now hold your breath for four counts. One, two, three, four.",
+        "Slowly exhale through your mouth for four counts. One, two, three, four.",
+        "Hold your breath again for four counts. One, two, three, four.",
+        "Great. Let's repeat that cycle. Breathe in for four counts. One, two, three, four.",
+        "Hold for four counts. One, two, three, four.",
+        "Exhale for four counts. One, two, three, four.",
+        "Hold for four counts. One, two, three, four.",
+        "One more round. Inhale, one, two, three, four.",
+        "Hold, one, two, three, four.",
+        "Exhale, one, two, three, four.",
+        "Hold, one, two, three, four.",
+        "Well done. Notice how your body feels. You can return to this exercise anytime you need to feel centered."
+      ]
+    },
+    {
+      "id": "breathing_02",
+      "name": "4-7-8 Breathing",
+      "category": "breathing",
+      "difficulty": "beginner",
+      "durationSeconds": 120,
+      "summary": "The 4-7-8 technique helps reduce anxiety and promote sleep. You inhale for four counts, hold for seven, and exhale for eight.",
+      "steps": [
+        "Let's practice 4-7-8 breathing. Sit comfortably and relax your shoulders.",
+        "Place the tip of your tongue gently behind your upper front teeth.",
+        "Exhale completely through your mouth, making a whooshing sound.",
+        "Now close your mouth and inhale quietly through your nose for four counts. One, two, three, four.",
+        "Hold your breath for seven counts. One, two, three, four, five, six, seven.",
+        "Exhale completely through your mouth for eight counts. One, two, three, four, five, six, seven, eight.",
+        "That's one cycle. Let's do it again. Inhale through your nose for four counts.",
+        "Hold for seven counts.",
+        "Exhale through your mouth for eight counts.",
+        "One more round. Inhale for four.",
+        "Hold for seven.",
+        "Exhale for eight.",
+        "Wonderful. Let your breathing return to normal. Notice the calm settling into your body."
+      ]
+    },
+    {
+      "id": "breathing_03",
+      "name": "Diaphragmatic Breathing",
+      "category": "breathing",
+      "difficulty": "beginner",
+      "durationSeconds": 180,
+      "summary": "Diaphragmatic breathing, or belly breathing, engages your diaphragm fully and activates the relaxation response in your body.",
+      "steps": [
+        "Let's practice belly breathing. Place one hand on your chest and the other on your belly.",
+        "Breathe in slowly through your nose. Focus on letting your belly push your hand out. Your chest should stay mostly still.",
+        "Now exhale slowly through pursed lips. Feel your belly gently fall inward.",
+        "Again, inhale deeply into your belly. Feel it rise like a balloon filling with air.",
+        "Exhale slowly. Let the air flow out naturally.",
+        "Continue this rhythm. Breathe in through your nose, letting your belly expand.",
+        "And breathe out through your mouth, feeling your belly soften.",
+        "Inhale deeply. Your belly rises.",
+        "Exhale slowly. Your belly falls.",
+        "Two more breaths. Inhale and fill your belly with air.",
+        "Exhale and release all the tension.",
+        "Last one. Deep breath in.",
+        "And a long, slow breath out.",
+        "Great work. Belly breathing helps activate your body's natural relaxation response. Practice this anytime you feel tense."
+      ]
+    },
+    {
+      "id": "breathing_04",
+      "name": "Alternate Nostril Breathing",
+      "category": "breathing",
+      "difficulty": "intermediate",
+      "durationSeconds": 180,
+      "summary": "Alternate nostril breathing is a yogic technique that balances the left and right sides of your brain, promoting calm and focus.",
+      "steps": [
+        "Let's practice alternate nostril breathing. Sit comfortably with your spine tall.",
+        "Bring your right hand up to your nose. Use your right thumb to gently close your right nostril.",
+        "Inhale slowly and deeply through your left nostril.",
+        "Now use your right ring finger to close your left nostril. Release your thumb from the right nostril.",
+        "Exhale slowly through your right nostril.",
+        "Keeping your left nostril closed, inhale through your right nostril.",
+        "Close your right nostril with your thumb again. Release your ring finger.",
+        "Exhale through your left nostril. That completes one full cycle.",
+        "Let's continue. Close the right nostril and inhale through the left.",
+        "Switch. Exhale through the right.",
+        "Inhale through the right.",
+        "Switch. Exhale through the left.",
+        "One more cycle at your own pace. Inhale left, switch, exhale right. Inhale right, switch, exhale left.",
+        "Gently release your hand and breathe normally. Notice the sense of balance and stillness."
+      ]
+    },
+    {
+      "id": "breathing_05",
+      "name": "Equal Breathing",
+      "category": "breathing",
+      "difficulty": "beginner",
+      "durationSeconds": 120,
+      "summary": "Equal breathing means matching the length of your inhale to your exhale. This simple balance calms the nervous system.",
+      "steps": [
+        "Let's practice equal breathing. Close your eyes and relax.",
+        "Breathe in through your nose for four counts. One, two, three, four.",
+        "Now breathe out through your nose for four counts. One, two, three, four.",
+        "Inhale, one, two, three, four.",
+        "Exhale, one, two, three, four.",
+        "Keep this steady rhythm. In for four.",
+        "Out for four.",
+        "In for four.",
+        "Out for four.",
+        "Two more rounds. Inhale, one, two, three, four.",
+        "Exhale, one, two, three, four.",
+        "Last one. Inhale, one, two, three, four.",
+        "Exhale, one, two, three, four.",
+        "Let your breath return to its natural pace. This simple technique is something you can use anywhere, anytime."
+      ]
+    },
+    {
+      "id": "breathing_06",
+      "name": "Lion's Breath",
+      "category": "breathing",
+      "difficulty": "beginner",
+      "durationSeconds": 60,
+      "summary": "Lion's breath is an energizing technique that releases tension in your face and throat. It involves a forceful exhale with your mouth wide open.",
+      "steps": [
+        "Let's try lion's breath. This one is fun and a great tension reliever.",
+        "Sit comfortably. Place your hands on your knees.",
+        "Inhale deeply through your nose.",
+        "Now open your mouth wide, stick out your tongue, and exhale forcefully, making a 'ha' sound from deep in your belly.",
+        "Great. Inhale again through your nose.",
+        "Open wide, tongue out, and exhale with a big 'ha' sound. Really let it go.",
+        "One more time. Deep breath in.",
+        "And roar it out. Tongue out, eyes wide, 'ha!'",
+        "Wonderful. Relax your face and breathe normally. Notice how that released tension from your jaw and face."
+      ]
+    },
+    {
+      "id": "breathing_07",
+      "name": "Pursed Lip Breathing",
+      "category": "breathing",
+      "difficulty": "beginner",
+      "durationSeconds": 120,
+      "summary": "Pursed lip breathing slows your breathing down and helps you relax. It's especially helpful when you feel short of breath.",
+      "steps": [
+        "Let's practice pursed lip breathing. Relax your neck and shoulders.",
+        "Inhale slowly through your nose for two counts. One, two.",
+        "Now pucker your lips as if you're about to blow out a candle.",
+        "Exhale slowly and gently through your pursed lips for four counts. One, two, three, four.",
+        "Good. Inhale through your nose. One, two.",
+        "Exhale through pursed lips. One, two, three, four.",
+        "The exhale is always twice as long as the inhale. Breathe in. One, two.",
+        "Breathe out slowly. One, two, three, four.",
+        "In. One, two.",
+        "Out. One, two, three, four.",
+        "Two more. In. One, two.",
+        "Out. One, two, three, four.",
+        "Last one. In. One, two.",
+        "Out. One, two, three, four.",
+        "Well done. This technique is great for calming down quickly in stressful moments."
+      ]
+    },
+    {
+      "id": "breathing_08",
+      "name": "Resonant Breathing",
+      "category": "breathing",
+      "difficulty": "intermediate",
+      "durationSeconds": 150,
+      "summary": "Resonant breathing, also called coherent breathing, involves breathing at a rate of five breaths per minute. This pace maximizes heart rate variability and reduces stress.",
+      "steps": [
+        "Let's practice resonant breathing. The goal is five breaths per minute: six seconds in, six seconds out.",
+        "Close your eyes and settle in.",
+        "Inhale slowly for six counts. One, two, three, four, five, six.",
+        "Exhale slowly for six counts. One, two, three, four, five, six.",
+        "Inhale. One, two, three, four, five, six.",
+        "Exhale. One, two, three, four, five, six.",
+        "Keep this smooth, steady rhythm. In for six.",
+        "Out for six.",
+        "In for six.",
+        "Out for six.",
+        "You're doing great. Two more breaths. In for six.",
+        "Out for six.",
+        "Last breath. In, one, two, three, four, five, six.",
+        "Out, one, two, three, four, five, six.",
+        "Let your breathing return to normal. This pace is the sweet spot for calming your nervous system."
+      ]
+    },
+    {
+      "id": "breathing_09",
+      "name": "Morning Energizer Breath",
+      "category": "breathing",
+      "difficulty": "intermediate",
+      "durationSeconds": 90,
+      "summary": "This energizing breath pattern uses short, powerful exhales to wake up your body and sharpen your focus for the day ahead.",
+      "steps": [
+        "Let's do an energizing morning breath. Sit up tall and take a normal breath to prepare.",
+        "Inhale halfway through your nose.",
+        "Now do a short, sharp exhale through your nose, pumping your belly inward.",
+        "Inhale passively and exhale sharply again. Think of the exhale as a quick pump.",
+        "Continue at a pace of about one exhale per second. Pump, pump, pump.",
+        "Keep going for ten more pumps.",
+        "And stop. Take a deep, slow breath in through your nose.",
+        "Exhale slowly through your mouth.",
+        "Let's do one more round. Begin the pumping exhales again.",
+        "Continue for ten to fifteen pumps.",
+        "And stop. Deep breath in.",
+        "Slow breath out.",
+        "Notice the tingling, alert energy in your body. You're ready to start your day with focus."
+      ]
+    },
+    {
+      "id": "breathing_10",
+      "name": "5-5-5 Triangle Breathing",
+      "category": "breathing",
+      "difficulty": "beginner",
+      "durationSeconds": 120,
+      "summary": "Triangle breathing uses three equal phases: inhale, hold, and exhale, each for five counts. It creates a calming triangle rhythm.",
+      "steps": [
+        "Let's practice triangle breathing. Imagine drawing a triangle with your breath.",
+        "Inhale for five counts. One, two, three, four, five.",
+        "Hold for five counts. One, two, three, four, five.",
+        "Exhale for five counts. One, two, three, four, five.",
+        "Side one: inhale. One, two, three, four, five.",
+        "Side two: hold. One, two, three, four, five.",
+        "Side three: exhale. One, two, three, four, five.",
+        "Continue the triangle. In for five.",
+        "Hold for five.",
+        "Out for five.",
+        "Two more triangles. Inhale, one, two, three, four, five.",
+        "Hold, one, two, three, four, five.",
+        "Exhale, one, two, three, four, five.",
+        "Last triangle. In. Hold. Out. Each for five slow counts.",
+        "Let your breath return to normal. You've completed your triangle breathing practice."
+      ]
+    },
+    {
+      "id": "breathing_11",
+      "name": "Ocean Breath",
+      "category": "breathing",
+      "difficulty": "intermediate",
+      "durationSeconds": 150,
+      "summary": "Ocean breath, known as Ujjayi in yoga, creates a soft sound like ocean waves. It warms the body and focuses the mind.",
+      "steps": [
+        "Let's practice ocean breath. This creates a gentle wave-like sound in your throat.",
+        "Start by inhaling through your nose. Slightly constrict the back of your throat, as if you're fogging up a mirror.",
+        "Now exhale through your nose with that same slight constriction. You should hear a soft, whispery sound.",
+        "Inhale. Feel the air flow across the back of your throat. Listen to the sound.",
+        "Exhale. Like a gentle ocean wave rolling out.",
+        "Continue this rhythm. Each inhale sounds like a wave rolling in.",
+        "Each exhale sounds like a wave rolling back out to sea.",
+        "Inhale. Waves in.",
+        "Exhale. Waves out.",
+        "Keep going for a few more breaths at your own pace.",
+        "Inhale. Exhale.",
+        "Inhale. Exhale.",
+        "Gently release the throat constriction and breathe normally. Notice the calm warmth in your body."
+      ]
+    },
+    {
+      "id": "breathing_12",
+      "name": "Staircase Breath",
+      "category": "breathing",
+      "difficulty": "intermediate",
+      "durationSeconds": 120,
+      "summary": "Staircase breathing breaks your inhale into small sips of air, like climbing stairs, before one long exhale. It builds lung capacity and focus.",
+      "steps": [
+        "Let's try staircase breathing. Instead of one smooth inhale, you'll take small sips of air.",
+        "Take a small sip of air through your nose. Pause.",
+        "Another small sip. Pause.",
+        "Another sip. Pause.",
+        "One more sip until your lungs feel comfortably full.",
+        "Now exhale in one long, smooth breath out through your mouth.",
+        "Let's do that again. Small sip in. Pause. Sip. Pause. Sip. Pause. Sip.",
+        "Long exhale out.",
+        "Once more. Sip, pause, sip, pause, sip, pause, sip.",
+        "And a slow, complete exhale.",
+        "Last round. Build up your breath in small steps.",
+        "And release it all in one long exhale.",
+        "Breathe normally. This technique is wonderful for building focus and expanding your breath capacity."
+      ]
+    },
+    {
+      "id": "breathing_13",
+      "name": "Counted Exhale Relaxation",
+      "category": "breathing",
+      "difficulty": "beginner",
+      "durationSeconds": 150,
+      "summary": "This exercise focuses on progressively longer exhales to activate your parasympathetic nervous system and deepen relaxation.",
+      "steps": [
+        "Let's practice counted exhale relaxation. We'll gradually lengthen your exhale to deepen calm.",
+        "Inhale naturally through your nose.",
+        "Exhale for four counts. One, two, three, four.",
+        "Inhale naturally.",
+        "Now exhale for five counts. One, two, three, four, five.",
+        "Inhale naturally.",
+        "Exhale for six counts. One, two, three, four, five, six.",
+        "Inhale naturally.",
+        "Exhale for seven counts. One, two, three, four, five, six, seven.",
+        "Inhale naturally.",
+        "Exhale for eight counts. One, two, three, four, five, six, seven, eight.",
+        "Now stay at eight. Inhale naturally.",
+        "Exhale for eight. One, two, three, four, five, six, seven, eight.",
+        "One final breath. Inhale.",
+        "Exhale for eight. One, two, three, four, five, six, seven, eight.",
+        "Breathe normally. Notice how slowing your exhale brought a wave of calm through your body."
+      ]
+    },
+    {
+      "id": "breathing_14",
+      "name": "Grounding Breath",
+      "category": "breathing",
+      "difficulty": "beginner",
+      "durationSeconds": 120,
+      "summary": "Grounding breath combines deep breathing with body awareness to help you feel present and connected to the moment.",
+      "steps": [
+        "Let's practice a grounding breath. Feel your feet on the floor or your body in the chair.",
+        "Take a deep breath in and imagine drawing energy up from the ground through your feet.",
+        "Exhale and feel yourself becoming heavier, more grounded.",
+        "Inhale again. Feel the support beneath you. The earth holding you up.",
+        "Exhale and release any floating or anxious feelings downward.",
+        "Breathe in. You are here. You are safe. You are supported.",
+        "Breathe out. Let gravity do its work.",
+        "Inhale. Feel the steadiness of the ground.",
+        "Exhale. Settle deeper into this moment.",
+        "Two more breaths. Inhale stability.",
+        "Exhale restlessness.",
+        "Last breath. Inhale presence.",
+        "Exhale everything else.",
+        "Open your eyes when you're ready. You are grounded and centered."
+      ]
+    },
+    {
+      "id": "breathing_15",
+      "name": "Sleep Preparation Breath",
+      "category": "breathing",
+      "difficulty": "beginner",
+      "durationSeconds": 180,
+      "summary": "This gentle breathing pattern is designed to prepare your body and mind for restful sleep by progressively slowing your breath.",
+      "steps": [
+        "Let's prepare for sleep with some gentle breathing. Lie down comfortably and close your eyes.",
+        "Take a natural breath in and sigh it out through your mouth.",
+        "Again, breathe in gently and sigh it out. Let your body sink into the bed.",
+        "Now breathe in slowly for four counts. One, two, three, four.",
+        "Exhale for six counts. One, two, three, four, five, six.",
+        "Inhale for four. One, two, three, four.",
+        "Exhale for six. One, two, three, four, five, six.",
+        "Let each exhale carry away the thoughts of the day.",
+        "Inhale softly. One, two, three, four.",
+        "Exhale and let go. One, two, three, four, five, six.",
+        "Your body is getting heavier. Your mind is getting quieter.",
+        "Inhale gently. One, two, three, four.",
+        "Exhale slowly. One, two, three, four, five, six.",
+        "Continue breathing at this gentle pace. There's nothing to do, nowhere to be.",
+        "Just breathe and drift. Goodnight."
+      ]
+    }
+  ],
+  "affirmations": [
+    {
+      "id": "affirmation_01",
+      "category": "affirmation",
+      "text": "I am calm, centered, and at peace with this moment."
+    },
+    {
+      "id": "affirmation_02",
+      "category": "affirmation",
+      "text": "I release what I cannot control and focus on what I can."
+    },
+    {
+      "id": "affirmation_03",
+      "category": "affirmation",
+      "text": "I am worthy of rest, peace, and stillness."
+    },
+    {
+      "id": "affirmation_04",
+      "category": "affirmation",
+      "text": "My mind is clear. My heart is open. My body is relaxed."
+    },
+    {
+      "id": "affirmation_05",
+      "category": "affirmation",
+      "text": "I choose to respond with patience and kindness today."
+    },
+    {
+      "id": "affirmation_06",
+      "category": "affirmation",
+      "text": "I am enough, exactly as I am right now."
+    },
+    {
+      "id": "affirmation_07",
+      "category": "affirmation",
+      "text": "I trust the process of life and welcome what comes with an open heart."
+    },
+    {
+      "id": "affirmation_08",
+      "category": "affirmation",
+      "text": "Every breath I take fills me with calm and clarity."
+    },
+    {
+      "id": "mantra_01",
+      "category": "mantra",
+      "text": "Breathing in, I calm my body. Breathing out, I smile."
+    },
+    {
+      "id": "mantra_02",
+      "category": "mantra",
+      "text": "I am here. I am now. That is enough."
+    },
+    {
+      "id": "mantra_03",
+      "category": "mantra",
+      "text": "Let go. Let be. Let in."
+    },
+    {
+      "id": "mantra_04",
+      "category": "mantra",
+      "text": "Peace begins with me."
+    },
+    {
+      "id": "mantra_05",
+      "category": "mantra",
+      "text": "This moment is all there is."
+    },
+    {
+      "id": "mantra_06",
+      "category": "mantra",
+      "text": "I breathe in strength. I breathe out doubt."
+    },
+    {
+      "id": "mantra_07",
+      "category": "mantra",
+      "text": "Inhale possibility. Exhale resistance."
+    }
+  ],
+  "reminders": [
+    {
+      "id": "reminder_01",
+      "text": "Pause for a moment. Take three slow, deep breaths before continuing with your day."
+    },
+    {
+      "id": "reminder_02",
+      "text": "Check in with your body right now. Are you holding tension anywhere? Relax your shoulders, unclench your jaw, and soften your hands."
+    },
+    {
+      "id": "reminder_03",
+      "text": "You've been doing great. Take a moment to appreciate how far you've come today."
+    },
+    {
+      "id": "reminder_04",
+      "text": "Step away from your screen for a minute. Look at something far away and let your eyes rest."
+    },
+    {
+      "id": "reminder_05",
+      "text": "Drink a glass of water mindfully. Feel the coolness, taste the freshness, and notice how your body receives it."
+    },
+    {
+      "id": "reminder_06",
+      "text": "Notice five things you can see right now. Let your awareness settle into the present moment."
+    },
+    {
+      "id": "reminder_07",
+      "text": "Place your hand on your heart and take a slow breath. Remind yourself: I am doing my best, and that is enough."
+    },
+    {
+      "id": "reminder_08",
+      "text": "Let go of one worry right now. Just one. You can pick it back up later if you need to, but for now, set it down."
+    },
+    {
+      "id": "reminder_09",
+      "text": "Stretch your arms above your head. Roll your neck gently. Your body carries you through everything. Give it a moment of care."
+    },
+    {
+      "id": "reminder_10",
+      "text": "Think of one thing you're grateful for right now. Hold it in your mind and let the feeling of gratitude spread through you."
+    },
+    {
+      "id": "reminder_11",
+      "text": "Slow down. Whatever you're doing right now, try doing it at half speed for the next thirty seconds."
+    },
+    {
+      "id": "reminder_12",
+      "text": "Listen to the sounds around you for a moment. Don't judge them. Just notice them. This is the soundtrack of your life right now."
+    },
+    {
+      "id": "reminder_13",
+      "text": "Smile gently, even if no one is watching. Research shows that smiling can shift your mood, even when you don't feel like it."
+    },
+    {
+      "id": "reminder_14",
+      "text": "Take a moment to feel your feet on the ground. Press them down gently and feel connected to the earth beneath you."
+    },
+    {
+      "id": "reminder_15",
+      "text": "Before you move on to the next thing, take one conscious breath. Just one. Let it be a bridge between what was and what's next."
+    }
+  ]
+}
